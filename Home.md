@@ -4,3 +4,9 @@ Welcome to the VS-4Dvis-1 wiki!
 
 * render
   * ray cast
+    * buffers
+      * faces
+      * lights
+      * rays
+        * view rays
+        * light rays
